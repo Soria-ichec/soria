@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BpzPEenQ.js";import{t}from"./useNavigate-CqKeyTaU.js";import{i as n}from"./i18n-DchOMBPR.js";import{f as r}from"./index-BGjl3Z96.js";import{t as i}from"./Welcome-BEPVhE0U.js";var a=e();function o(){let{source:e,demo:o}=r.useSearch();return n(e=>e.demoActive)||o===`1`?(0,a.jsx)(t,{to:`/aujourdhui`}):(0,a.jsx)(i,{source:e})}export{o as component};
