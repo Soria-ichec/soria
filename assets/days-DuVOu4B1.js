@@ -1,0 +1,1 @@
+var e={fr:[`L`,`M`,`M`,`J`,`V`,`S`,`D`],en:[`M`,`T`,`W`,`T`,`F`,`S`,`S`],nl:[`M`,`D`,`W`,`D`,`V`,`Z`,`Z`]},t=t=>e[t]??e.fr,n=(e,n)=>t(n)[(new Date(e+`T12:00:00`).getDay()+6)%7];export{t as n,n as t};
